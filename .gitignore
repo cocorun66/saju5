@@ -4,3 +4,8 @@ upstream/
 # 설치 파일과 빌드 결과
 node_modules/
 dist/
+
+# 비밀값과 Vercel 로컬 설정은 올리지 않음
+.env
+.env.*
+.vercel/
