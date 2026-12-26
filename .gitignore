@@ -1,0 +1,6 @@
+# 원본 라이브러리 참고용 복사본 (별도 저장소: github.com/golbin/ssaju)
+upstream/
+
+# 설치 파일과 빌드 결과
+node_modules/
+dist/
